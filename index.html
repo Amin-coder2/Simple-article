@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      href="resources/favicon.ico"
+      type="image/x-icon"
+      sizes="96x96"
+    />
+
+    <title>Simple Article Listing | devChallenges.io</title>
+
+    <!--You are welcome to delete these styles or modify them in your own stylesheet -->
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        height: 100vh;
+        font-family: sans-serif;
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 60px 20px
+      }
+
+      header{
+        text-align: center;
+        margin-bottom: 48px;
+      }
+
+      header h1{
+        font-size: 2rem;
+        font-weight: 800;
+        margin-bottom: 24px;
+      }
+
+      .divider {
+        color: #aaa;
+        letter-spacing: 4px;
+        font-size: 1rem;
+      }
+
+      .post {
+        display: flex;
+        align-items: center;
+        gap: 40px;
+        margin-bottom: 48px;
+      }
+
+      .post img{
+        width: 150px;
+        height: 150px;
+        object-fit: cover;
+        border-radius: 12px;
+        flex-shrink: 0;
+      }
+
+      .post-info h2{
+        font-size: 1.1rem;
+        font-weight: 700;
+        margin-bottom: 12px;
+        line-height: 1.4;
+      }
+
+      .date {
+        color:#888;
+        font-size: 0.9rem;
+      }
+      
+      .author-info {
+        font-size: 14px;
+        text-align: center;
+        margin-top: 16px;
+        color: rgb(55, 65, 81);
+      }
+
+      .author-info a {
+        text-decoration: none;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>We release interesting articles about technology</h1>
+      <p class="divider">////////////////////</p>
+    </header>
+    <main>
+      <article class="post">
+        <img
+          src="./resources/photo_1@2x.png"
+          alt="Unlocking the power of cloud"
+        />
+        <div class="post-info">
+          <h2>
+            Unlocking the power of Cloud Computing: A Guide to Scalable
+            Solutions
+          </h2>
+          <p>November 12, 2024</p>
+        </div>
+      </article>
+      <article class="post">
+        <img src="./resources/photo_2@2x.png" alt="The future of AI" />
+        <div class="post-info">
+          <h2>
+            The future of AI: How Machine learning is Revolutionizing Industries
+          </h2>
+          <p>November 12,2024</p>
+        </div>
+      </article>
+      <article class="post">
+        <img src="./resources/photo_3@2x.png" alt="Impact of 5G on Business">
+        <div class="post-info">
+          <h2>
+            The Impact of 5G on Business: How Faster Networks are Transforming the Way We Work
+          </h2>
+          <p>
+            November 12, 2024
+          </p>
+        </div>
+      </article>
+    </main>
+    <div class="author-info">
+      Coded by <a href="https://github.com/Amin-coder2">Amin Abel Gil</a> | Challenge by
+      <a href="https://www.devchallenges.io?ref=challenge" target="_blank"
+        >devChallenges.io</a
+      >.
+    </div>
+  </body>
+</html>
